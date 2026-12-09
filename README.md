@@ -90,7 +90,6 @@ The data preparation module supports the following datasets:
 | MIRFlickr | `mirflickr` | `im<number>.jpg` images and concept annotation `.txt` files inside an `annotations` directory. |
 | NIH ChestX-ray14 | `chestxray14` | PNG images and a `Data_Entry_2017*.csv` metadata file containing image names, finding labels, and patient IDs. |
 
-Download the dataset from its official source and extract it into a local directory. Keep the original dataset files unchanged.
 
 ### Dataset preparation notes
 
