@@ -372,18 +372,3 @@ The files are created by different stages of the workflow:
 | `metrics.json` | Stores image retrieval evaluation metrics |
 | `replay.db` | Stores previously used authentication nonces |
 | `audit.jsonl` | Stores retrieval activity records |
-
-## Important Notes
-
-- Run commands from the `QSecureCBIRNet` project root.
-- Use the same output directory and master key for training, indexing, evaluation, and retrieval for a given model run.
-- Do not delete or replace `master.key` after creating the encrypted index. A different key will prevent the existing index from being decrypted.
-- Use a new nonce for every authenticated retrieval request.
-- Keep dataset manifests and image paths accessible when running training, indexing, and evaluation.
-- The default model uses a pretrained ViT configuration. Downloading pretrained weights may require an internet connection on the first run.
-- The PyTorch quantum simulator is the default backend. PennyLane can be selected with `--backend pennylane`; finite-shot execution can be configured with `--shots`.
-- GPU execution is selected automatically when CUDA is available; otherwise, the program runs on CPU.
-
-## License
-
-Add the applicable license and dataset-specific usage terms before distributing the project.
