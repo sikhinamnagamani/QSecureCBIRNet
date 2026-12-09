@@ -8,7 +8,6 @@ Python 3.10+ recommended. Install `pip install -r requirements.txt` and run from
 python -m pytest -q
 python run.py demo --out runs/demo
 ```
-The demo uses generated images and a small transformer, not paper datasets. Its metrics are not manuscript results.
 
 ## Real data
 Download Caltech-101 (https://data.caltech.edu/records/mzrjq-6wc02), MIRFlickr (https://press.liacs.nl/mirflickr/) or NIH ChestX-ray14 (https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest). Extract locally. NIH requires Data_Entry_2017 CSV and PNG files; MIRFlickr requires im<number>.jpg and concept annotation text files under an annotations directory. Unannotated MIRFlickr images and Caltech background are excluded. NIH No Finding is treated as a label. Inspect the generated manifest and counts before training. Rare-label stratification falls back to random splitting. NIH groups are patient-disjoint.
