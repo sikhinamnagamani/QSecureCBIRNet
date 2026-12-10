@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1489675159.svg)](https://doi.org/10.5281/zenodo.25033325)
 # QSecureCBIRNet
 
 QSecureCBIRNet is an image retrieval system that combines Vision Transformer (ViT) feature extraction, attention-based feature refinement, a four-qubit quantum circuit module, binary hashing, and cryptographic protection for image retrieval.
